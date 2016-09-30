@@ -7,6 +7,13 @@
 * 3.2.4, [OnePlus3_MM_160806.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3_MM_160806.tar.gz)
 
 
+## OnePlus X
+
+* 3.1.3, [OnePlusX_MM_160929.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlusX_MM_160929.tar.gz)
+
+* 3.1.2, [OnePlusX_MM_160923.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlusX_MM_160923.tar.gz)
+
+
 ## OnePlus 2
 
 * 3.1.0, [OnePlus2_MM_160826.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus2_MM_160826.tar.gz)
