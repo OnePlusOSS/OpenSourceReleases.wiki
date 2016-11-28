@@ -1,5 +1,10 @@
 # Open Source Releases
 
+## OnePlus 3T
+
+* 3.5.3, [OnePlus3T_MM_161122.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3T_MM_161122.tar.gz)
+
+
 ## OnePlus 3
 
 * 3.2.6, [OnePlus3_MM_160914.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3_MM_160914.tar.gz)
