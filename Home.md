@@ -1,5 +1,10 @@
 # Open Source Releases
 
+## OnePlus 5
+
+* 4.5.1, [cheeseburger_N_170620.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_N_170620.tar.gz)
+
+
 ## OnePlus 3T
 
 * 4.1.6, [OnePlus3T_N_170610.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3T_N_170610.tar.gz)
