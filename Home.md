@@ -2,6 +2,10 @@
 
 ## OnePlus 5
 
+* 4.5.3, [cheeseburger_N_170626.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_N_170626.tar.gz)
+
+* 4.5.2, [cheeseburger_N_170624.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_N_170624.tar.gz)
+
 * 4.5.1, [cheeseburger_N_170620.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_N_170620.tar.gz)
 
 
