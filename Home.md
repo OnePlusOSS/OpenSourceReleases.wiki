@@ -27,6 +27,8 @@
 
 ## OnePlus 3T
 
+* Open_beta_17, [OnePlus3T_O_171026_OBT17.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3T_O_171026_OBT17.tar.gz)
+
 * 4.5.1, [OnePlus3T_N_171012.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3T_N_171012.tar.gz)
 
 * Open_beta_16, [OnePlus3T_O_171013_OBT16.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3T_O_171013_OBT16.tar.gz)
@@ -67,6 +69,8 @@
 
 
 ## OnePlus 3
+
+* Open_beta_26, [OnePlus3_O_171026_OBT26.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3_O_171026_OBT26.tar.gz)
 
 * 4.5.1, [OnePlus3_N_171012.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3_N_171012.tar.gz)
 
