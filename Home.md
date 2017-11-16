@@ -1,5 +1,10 @@
 # Open Source Releases
 
+## OnePlus 5T
+
+* 4.7.1, [dumpling_N_171110.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_N_171110.tar.gz)
+
+
 ## OnePlus 5
 
 * 4.5.14, [cheeseburger_N_171031.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_N_171031.tar.gz)
