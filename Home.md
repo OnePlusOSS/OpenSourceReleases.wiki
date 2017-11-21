@@ -2,6 +2,8 @@
 
 ## OnePlus 5T
 
+* 4.7.2, [dumpling_N_171115.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_N_171115.tar.gz)
+
 * 4.7.1, [dumpling_N_171110.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_N_171110.tar.gz)
 
 
