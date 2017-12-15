@@ -11,6 +11,8 @@
 
 ## OnePlus 5
 
+* Open_beta_2, [cheeseburger_O_171213_OBT2.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_171213_OBT2.tar.gz)
+
 * 4.5.15, [cheeseburger_N_171205.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_N_171205.tar.gz)
 
 * Open_beta_1, [cheeseburger_O_171125_OBT1.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_171125_OBT1.tar.gz)
