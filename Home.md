@@ -1,6 +1,7 @@
 # Open Source Releases
 
 ## OnePlus 5T
+* 5.0.2, [dumpling_O_180128.tar.gz](http://oneplusoss.s3.amazonaws.com/dumpling_O_180128.tar.gz)
 
 * Open_beta_2, [dumpling_O_180114_OBT2.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_180114_OBT2.tar.gz)
 
