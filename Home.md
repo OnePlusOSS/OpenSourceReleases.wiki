@@ -1,6 +1,8 @@
 # Open Source Releases
 
 ## OnePlus 5T
+* OP5T_O2_Open_8 [dumpling_O_180514_OBT8.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_180514_OBT8.tar.gz)
+
 * OP5T_O2_Open_4 [dumpling_O_180310_OBT4.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_180310_OBT4.tar.gz)
 
 * 5.0.4, [dumpling_O_180223.tar.gz](http://oneplusoss.s3.amazonaws.com/dumpling_O_180223.tar.gz)
@@ -23,6 +25,8 @@
 
 
 ## OnePlus 5
+* OP5_H2_Open_10, [cheeseburger_O_180514_OBT10.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_180514_OBT10.tar.gz)
+
 * OP5_H2_Open_6, [cheeseburger_O_180309_OBT6.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_180309_OBT6.tar.gz)
 
 
