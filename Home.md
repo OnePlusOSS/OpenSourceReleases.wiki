@@ -1,7 +1,7 @@
 # Open Source Releases
 
 ## OnePlus 6
-* OxygenOS 5.1.11 [enchilada_O_MR1_180810.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_O_MR1_180810.tar.gz)
+* 5.1.11 [enchilada_O_MR1_180810.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_O_MR1_180810.tar.gz)
 
 ## OnePlus 5T
 * OP5T_O2_Open_8 [dumpling_O_180514_OBT8.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_180514_OBT8.tar.gz)
