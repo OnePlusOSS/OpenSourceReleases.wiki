@@ -31,6 +31,9 @@
 
 
 ## OnePlus 5
+
+* OP5_H2_Open_18, [cheeseburger_O_MR1_180906_OBT18.tar.gz](http://oneplusoss.s3.amazonaws.com/cheeseburger_O_MR1_180906_OBT18.tar.gz)
+
 * OP5_H2_Open_10, [cheeseburger_O_180514_OBT10.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_180514_OBT10.tar.gz)
 
 * OP5_H2_Open_6, [cheeseburger_O_180309_OBT6.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_180309_OBT6.tar.gz)
