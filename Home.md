@@ -4,6 +4,9 @@
 * 5.1.11 [enchilada_O_MR1_180810.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_O_MR1_180810.tar.gz)
 
 ## OnePlus 5T
+
+* OP5T_O2_Open_16 [dumpling_O_MR1_180906_OBT16.tar.gz](http://oneplusoss.s3.amazonaws.com/dumpling_O_MR1_180906_OBT16.tar.gz)
+
 * OP5T_O2_Open_8 [dumpling_O_180514_OBT8.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_180514_OBT8.tar.gz)
 
 * OP5T_O2_Open_4 [dumpling_O_180310_OBT4.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_180310_OBT4.tar.gz)
