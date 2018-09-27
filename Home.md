@@ -1,8 +1,10 @@
 # Open Source Releases
 
 ## OnePlus 6
-* 5.1.11 [enchilada_O_MR1_180810.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_O_MR1_180810.tar.gz)
 * 9.0 [enchilada_P_180915.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_P_180915.tar.gz)
+
+* 5.1.11 [enchilada_O_MR1_180810.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_O_MR1_180810.tar.gz)
+
 
 ## OnePlus 5T
 
