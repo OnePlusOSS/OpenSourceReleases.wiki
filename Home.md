@@ -7,6 +7,8 @@
 
 
 ## OnePlus 5T
+* OP5T_O2_Open_17 [dumpling_O_MR1_180920_OBT17.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_MR1_180920_OBT17.tar.gz)
+ 
 
 * OP5T_O2_Open_16 [dumpling_O_MR1_180906_OBT16.tar.gz](http://oneplusoss.s3.amazonaws.com/dumpling_O_MR1_180906_OBT16.tar.gz)
 
