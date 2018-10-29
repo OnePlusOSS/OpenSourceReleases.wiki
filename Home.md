@@ -1,5 +1,10 @@
 # Open Source Releases
 
+## OnePlus 6T
+
+* 9.0.4, [fajita_P_181024.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_181024.tar.gz)
+
+
 ## OnePlus 6
 * 9.0 [enchilada_P_180915.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_P_180915.tar.gz)
 
