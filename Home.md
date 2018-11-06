@@ -2,6 +2,8 @@
 
 ## OnePlus 6T
 
+* 9.0.5, [fajita_P_181103.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_181103.tar.gz)
+
 * 9.0.4, [fajita_P_181024.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_181024.tar.gz)
 
 
