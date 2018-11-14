@@ -14,9 +14,12 @@
 
 
 ## OnePlus 5T
+* 5.1.7, [dumpling_O_MR1_181105.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_MR1_181105.tar.gz)
+
+* 5.1.6, [dumpling_O_MR1_181009.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_MR1_181009.tar.gz)
+
 * OP5T_O2_Open_17 [dumpling_O_MR1_180920_OBT17.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_MR1_180920_OBT17.tar.gz)
  
-
 * OP5T_O2_Open_16 [dumpling_O_MR1_180906_OBT16.tar.gz](http://oneplusoss.s3.amazonaws.com/dumpling_O_MR1_180906_OBT16.tar.gz)
 
 * OP5T_O2_Open_8 [dumpling_O_180514_OBT8.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_180514_OBT8.tar.gz)
@@ -43,6 +46,9 @@
 
 
 ## OnePlus 5
+* 5.1.7, [cheeseburger_O_MR1_181105.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_MR1_181105.tar.gz)
+
+* 5.1.6, [cheeseburger_O_MR1_181009.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_MR1_181009.tar.gz)
 
 * OP5_H2_Open_18, [cheeseburger_O_MR1_180906_OBT18.tar.gz](http://oneplusoss.s3.amazonaws.com/cheeseburger_O_MR1_180906_OBT18.tar.gz)
 
