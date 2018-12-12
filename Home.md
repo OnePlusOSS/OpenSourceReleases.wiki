@@ -12,12 +12,16 @@
 
 
 ## OnePlus 6
+
 * 9.0 [enchilada_P_180915.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_P_180915.tar.gz)
 
 * 5.1.11 [enchilada_O_MR1_180810.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_O_MR1_180810.tar.gz)
 
 
 ## OnePlus 5T
+
+* Open_beta_20, [dumpling_P_181205_OBT20.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_P_181205_OBT20.tar.gz)
+
 * 5.1.7, [dumpling_O_MR1_181105.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_MR1_181105.tar.gz)
 
 * 5.1.6, [dumpling_O_MR1_181009.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_O_MR1_181009.tar.gz)
@@ -50,6 +54,9 @@
 
 
 ## OnePlus 5
+
+* Open_beta_22, [cheeseburger_P_181205_OBT22.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_P_181205_OBT22.tar.gz)
+
 * 5.1.7, [cheeseburger_O_MR1_181105.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_MR1_181105.tar.gz)
 
 * 5.1.6, [cheeseburger_O_MR1_181009.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_MR1_181009.tar.gz)
@@ -59,7 +66,6 @@
 * OP5_H2_Open_10, [cheeseburger_O_180514_OBT10.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_180514_OBT10.tar.gz)
 
 * OP5_H2_Open_6, [cheeseburger_O_180309_OBT6.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_180309_OBT6.tar.gz)
-
 
 * OP5_H2_Open_5, [cheeseburger_O_180309_OBT5.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_O_180309_OBT5.tar.gz)
 
