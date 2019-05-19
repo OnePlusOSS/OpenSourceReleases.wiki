@@ -1,11 +1,8 @@
 # Open Source Releases
 
-## OnePlus 7Pro
+## OnePlus 7 Pro
 
 * 9.5.3, [guacamole_P_190512.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_P_190512.tar.gz)
-
-
-## OnePlus 7
 
 * 9.5.5(TMO), [guacamolet_P_190502.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamolet_P_190502.tar.gz)
 
