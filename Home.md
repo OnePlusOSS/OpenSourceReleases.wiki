@@ -7,6 +7,13 @@
 * 9.5.5(TMO), [guacamolet_P_190502.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamolet_P_190502.tar.gz)
 
 
+## OnePlus 7
+
+* 9.5.3, [guacamoleb_P_190505.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190505.tar.gz)
+
+* 9.5.2 (EU), [guacamoleb_P_190515_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190515_EU.tar.gz)
+
+
 ## OnePlus 6T
 
 * 9.0.11(TMO), [fajitat_P_190510.tar.gz](https://oneplusoss.s3.amazonaws.com/fajitat_P_190510.tar.gz)
