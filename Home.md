@@ -23,9 +23,9 @@
 
 * 9.5.4, [guacamoleb_P_190523.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190523.tar.gz)
 
-* 9.5.3, [guacamoleb_P_190505.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190505.tar.gz)
+* 9.5.3 (EU), [guacamoleb_P_190515_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190515_EU.tar.gz)
 
-* 9.5.2 (EU), [guacamoleb_P_190515_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190515_EU.tar.gz)
+* 9.5.2, [guacamoleb_P_190505.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190505.tar.gz)
 
 
 ## OnePlus 6T
