@@ -78,6 +78,8 @@
 
 ## OnePlus 5T
 
+* 9.0.6, [dumpling_P_190527.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_P_190527.tar.gz)
+
 * OBT, [dumpling_P_190524_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_P_190524_OBT.tar.gz)
 
 * OBT, [dumpling_P_190513_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_P_190513_OBT.tar.gz)
@@ -138,6 +140,8 @@
 
 
 ## OnePlus 5
+
+* 9.0.6, [cheeseburger_P_190527.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_P_190527.tar.gz)
 
 * OBT, [cheeseburger_P_190524_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_P_190524_OBT.tar.gz)
 
