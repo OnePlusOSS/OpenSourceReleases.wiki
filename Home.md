@@ -25,6 +25,10 @@
 
 ## OnePlus 7
 
+* 9.5.5 (EU), [guacamoleb_P_190607_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190607_EU.tar.gz)
+
+* 9.5.5, [guacamoleb_P_190607.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190607.tar.gz)
+
 * 9.5.4 (EU), [guacamoleb_P_190523_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190523_EU.tar.gz)
 
 * 9.5.4, [guacamoleb_P_190523.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190523.tar.gz)
