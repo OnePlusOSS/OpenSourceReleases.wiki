@@ -40,6 +40,8 @@
 
 ## OnePlus 6T
 
+* OBT, [fajita_P_190610_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190610_OBT.tar.gz)
+
 * 9.0.14, [fajita_P_190528.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190528.tar.gz)
 
 * 9.0.13, [fajita_P_190403.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190403.tar.gz)
@@ -63,6 +65,8 @@
 
 ## OnePlus 6
 
+* OBT, [enchilada_P_190610_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_P_190610_OBT.tar.gz)
+
 * 9.0.6, [enchilada_P_190528.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_P_190528.tar.gz)
 
 * 9.0.5, [enchilada_P_190403.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_P_190403.tar.gz)
@@ -81,6 +85,8 @@
 
 
 ## OnePlus 5T
+
+* OBT, [dumpling_P_190610_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_P_190610_OBT.tar.gz)
 
 * 9.0.6, [dumpling_P_190527.tar.gz](https://oneplusoss.s3.amazonaws.com/dumpling_P_190527.tar.gz)
 
@@ -144,6 +150,8 @@
 
 
 ## OnePlus 5
+
+* OBT, [cheeseburger_P_190610_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_P_190610_OBT.tar.gz)
 
 * 9.0.6, [cheeseburger_P_190527.tar.gz](https://oneplusoss.s3.amazonaws.com/cheeseburger_P_190527.tar.gz)
 
