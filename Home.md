@@ -56,6 +56,8 @@
 
 ## OnePlus 6T
 
+* 9.0.15, [fajita_P_190625.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190625.tar.gz)
+
 * OBT, [fajita_P_190621_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190621_OBT.tar.gz)
 
 * OBT, [fajita_P_190610_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190610_OBT.tar.gz)
@@ -82,6 +84,8 @@
 
 
 ## OnePlus 6
+
+* 9.0.7, [enchilada_P_190625.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_P_190625.tar.gz)
 
 * OBT, [enchilada_P_190621_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_P_190621_OBT.tar.gz)
 
