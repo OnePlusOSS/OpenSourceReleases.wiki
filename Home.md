@@ -6,7 +6,7 @@
 
 * 9.5.9, [guacamole_P_190705.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_P_190705.tar.gz)
 
-* 9.5.8(TMO), [guacamolet_P_190616.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamolet_P_190616.tar.gz)
+* 9.5.8 (TMO), [guacamolet_P_190616.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamolet_P_190616.tar.gz)
 
 * 9.5.8 (EU), [guacamole_P_190616_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_P_190616_EU.tar.gz)
 
