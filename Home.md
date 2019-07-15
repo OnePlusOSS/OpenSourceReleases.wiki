@@ -2,7 +2,7 @@
 
 ## OnePlus 7 Pro
 
-* 9.5.5(EE), [guacamoleg_P_190618.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleg_P_190618.tar.gz)
+* 9.5.5 (EE), [guacamoleg_P_190618.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleg_P_190618.tar.gz)
 
 * 9.5.9 (EU), [guacamole_P_190705_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_P_190705_EU.tar.gz)
 
