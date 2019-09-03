@@ -2,9 +2,13 @@
 
 ## OnePlus 7 Pro
 
+* 9.5.12 (Sprint), [guacamoles_P_190820.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoles_P_190820.tar.gz)
+
 * 9.5.11 (EU), [guacamole_P_190728_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_P_190728_EU.tar.gz)
 
 * 9.5.11, [guacamole_P_190728.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_P_190728.tar.gz)
+
+* 9.5.10 (Elisa), [guacamoleg_P_190823.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleg_P_190823.tar.gz)
 
 * 9.5.10 (TMO), [guacamolet_P_190727.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamolet_P_190727.tar.gz)
 
