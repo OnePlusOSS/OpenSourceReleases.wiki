@@ -2,11 +2,19 @@
 
 ## OnePlus 7 Pro
 
+* 10.0.1 (EU), [guacamole_Q_191007_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_191007_EU.tar.gz)
+
+* 10.0.1, [guacamole_Q_191007.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_191007.tar.gz)
+
 * OBT, [guacamole_Q_191008_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_191008_OBT.tar.gz)
 
 * OBT, [guacamole_Q_190911_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_190911_OBT.tar.gz)
 
 * OBT, [guacamole_Q_190903_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_190903_OBT.tar.gz)
+
+* 10.0 (EU), [guacamole_Q_190917_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_190917_EU.tar.gz)
+
+* 10.0, [guacamole_Q_190917.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_190917.tar.gz)
 
 * 9.5.13, [guacamole_P_190828.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_P_190828.tar.gz)
 
@@ -74,11 +82,19 @@
 
 ## OnePlus 7
 
+* 10.0.1 (EU), [guacamoleb_Q_191007_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_191007_EU.tar.gz)
+
+* 10.0.1, [guacamoleb_Q_191007.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_191007.tar.gz)
+
 * OBT, [guacamoleb_Q_191008_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_191008_OBT.tar.gz)
 
 * OBT, [guacamoleb_Q_190911_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_190911_OBT.tar.gz)
 
 * OBT, [guacamoleb_Q_190903_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_190903_OBT.tar.gz)
+
+* 10.0 (EU), [guacamoleb_Q_190917_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_190917_EU.tar.gz)
+
+* 10.0, [guacamoleb_Q_190917.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_190917.tar.gz)
 
 * 9.5.8 (EU), [guacamoleb_P_190728_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_P_190728_EU.tar.gz)
 
