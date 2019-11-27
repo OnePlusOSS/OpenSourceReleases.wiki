@@ -133,6 +133,8 @@
 
 * OBT, [fajita_Q_191120_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_Q_191120_OBT.tar.gz)
 
+* OBT, [fajita_Q_191008_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_Q_191008_OBT.tar.gz)
+
 * 9.0.17, [fajita_P_190911.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190911.tar.gz)
 
 * OBT, [fajita_P_190830_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190830_OBT.tar.gz)
