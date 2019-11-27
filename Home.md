@@ -131,6 +131,10 @@
 
 ## OnePlus 6T
 
+* OBT, [fajita_Q_191120_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_Q_191120_OBT.tar.gz)
+
+* 9.0.17, [fajita_P_190911.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190911.tar.gz)
+
 * OBT, [fajita_P_190830_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190830_OBT.tar.gz)
 
 * 9.0.16, [fajita_P_190801.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190801.tar.gz)
@@ -138,6 +142,8 @@
 * OBT, [fajita_P_190716_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190716_OBT.tar.gz)
 
 * OBT, [fajita_P_190708_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190708_OBT.tar.gz)
+
+* 9.0.15(TMO), [fajitat_P_191016.tar.gz](https://oneplusoss.s3.amazonaws.com/fajitat_P_191016.tar.gz)
 
 * 9.0.15, [fajita_P_190625.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190625.tar.gz)
 
@@ -149,9 +155,9 @@
 
 * 9.0.13, [fajita_P_190403.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190403.tar.gz)
 
-* 9.0.11 (TMO), [fajitat_P_190510.tar.gz](https://oneplusoss.s3.amazonaws.com/fajitat_P_190510.tar.gz)
-
 * 9.0.12, [fajita_P_190123.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_190123.tar.gz)
+
+* 9.0.11 (TMO), [fajitat_P_190510.tar.gz](https://oneplusoss.s3.amazonaws.com/fajitat_P_190510.tar.gz)
 
 * 9.0.11, [fajita_P_181226.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_P_181226.tar.gz)
 
@@ -167,6 +173,12 @@
 
 
 ## OnePlus 6
+
+* OBT, [enchilada_Q_191120_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_Q_191120_OBT.tar.gz)
+
+* OBT, [enchilada_Q_191008_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_Q_191008_OBT.tar.gz)
+
+* 9.0.9, [enchilada_P_190911.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_P_190911.tar.gz)
 
 * OBT, [enchilada_P_190830_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_P_190830_OBT.tar.gz)
 
@@ -367,6 +379,8 @@
 
 ## OnePlus 3T
 
+* 9.0.6, [OnePlus3T_P_191104.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3T_P_191104.tar.gz)
+
 * 9.0.5, [OnePlus3T_P_190731.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3T_P_190731.tar.gz)
 
 * 9.0.4, [OnePlus3T_P_190625.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3T_P_190625.tar.gz)
@@ -425,6 +439,8 @@
 
 
 ## OnePlus 3
+
+* 9.0.6, [OnePlus3_P_191104.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3_P_191104.tar.gz)
 
 * 9.0.5, [OnePlus3_P_190731.tar.gz](https://oneplusoss.s3.amazonaws.com/OnePlus3_P_190731.tar.gz)
 
