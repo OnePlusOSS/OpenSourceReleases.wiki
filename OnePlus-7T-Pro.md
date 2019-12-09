@@ -1,0 +1,1 @@
+* 10.0.16 (TMO), [hotdogg_Q_191204.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogg_Q_191204.tar.gz)
