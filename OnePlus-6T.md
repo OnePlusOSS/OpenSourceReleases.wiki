@@ -1,5 +1,3 @@
-## OnePlus 6T
-
 * OBT, [fajita_Q_191120_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_Q_191120_OBT.tar.gz)
 
 * OBT, [fajita_Q_191008_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_Q_191008_OBT.tar.gz)
