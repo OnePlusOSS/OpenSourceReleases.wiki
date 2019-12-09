@@ -1,4 +1,4 @@
-If there is any advise or question of the released source code, please contact with oss.request@oneplus.com.
+Phone
 
 # [OnePlus 7 Pro](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-7-Pro)
 # [OnePlus 7](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-7)
