@@ -1,3 +1,7 @@
+* 10.3.0, [enchilada_Q_191214.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_Q_191214.tar.gz)
+
+* OBT, [enchilada_Q_191211_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_Q_191211_OBT.tar.gz)
+
 * OBT, [enchilada_Q_191120_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_Q_191120_OBT.tar.gz)
 
 * OBT, [enchilada_Q_191008_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/enchilada_Q_191008_OBT.tar.gz)
