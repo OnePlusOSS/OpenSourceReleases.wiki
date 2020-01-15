@@ -24,6 +24,8 @@
 
 * 9.5.13, [guacamole_P_190828.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_P_190828.tar.gz)
 
+* 9.5.12 (EE, Elisa), [guacamoleg_P_191217.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleg_P_191217.tar.gz)
+
 * 9.5.12 (Sprint), [guacamoles_P_190820.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoles_P_190820.tar.gz)
 
 * 9.5.11 (EE, Elisa), [guacamoleg_P_190925.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleg_P_190925.tar.gz)
