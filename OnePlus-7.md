@@ -1,3 +1,19 @@
+* 10.3.2, [guacamoleb_Q_200322.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_200322.tar.gz)
+
+* 10.3.1, [guacamoleb_Q_200202.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_200202.tar.gz)
+
+* 10.3.0, [guacamoleb_Q_191214.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_191214.tar.gz)
+
+* 10.0.4 (EU), [guacamoleb_Q_200202_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_200202_EU.tar.gz)
+
+* 10.0.3 (EU), [guacamoleb_Q_191206_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_191206_EU.tar.gz)
+
+* 10.0.3, [guacamoleb_Q_191203.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_191203.tar.gz)
+
+* 10.0.2 (EU), [guacamoleb_Q_191107_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_191107_EU.tar.gz)
+
+* 10.0.2, [guacamoleb_Q_191107.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_191107.tar.gz)
+
 * OBT, [guacamoleb_Q_191226_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_191226_OBT.tar.gz)
 
 * OBT, [guacamoleb_Q_191211_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_191211_OBT.tar.gz)
