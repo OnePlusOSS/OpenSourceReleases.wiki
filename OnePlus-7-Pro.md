@@ -1,6 +1,16 @@
+* 10.3.2, [guacamole_Q_200322.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_200322.tar.gz)
+
+* 10.3.1, [guacamole_Q_200202.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_200202.tar.gz)
+
+* 10.3.0, [guacamole_Q_191214.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_191214.tar.gz)
+
+* 10.0.3, [guacamole_Q_191203.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_191203.tar.gz)
+
 * OBT, [guacamole_Q_200121_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_200121_OBT.tar.gz)
 
 * 10.0.2 (TMO), [guacamolet_Q_200102.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamolet_Q_200102.tar.gz)
+
+* 10.0.2, [guacamole_Q_191107.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_191107.tar.gz)
 
 * OBT, [guacamole_Q_191226_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_191226_OBT.tar.gz)
 
