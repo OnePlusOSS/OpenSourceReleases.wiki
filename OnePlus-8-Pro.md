@@ -1,3 +1,15 @@
+* 10.5.8 (NA), [instantnoodlep_Q_200510_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_Q_200510_NA.tar.gz)
+
+* 10.5.8 (EU), [instantnoodlep_Q_200510_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_Q_200510_EU.tar.gz)
+
+* 10.5.8 (IN), [instantnoodlep_Q_200510_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_Q_200510_IN.tar.gz)
+
+* 10.5.7 (NA), [instantnoodlep_Q_200430_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_Q_200430_NA.tar.gz)
+
+* 10.5.7 (EU), [instantnoodlep_Q_200430_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_Q_200430_EU.tar.gz)
+
+* 10.5.7 (IN), [instantnoodlep_Q_200430_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_Q_200430_IN.tar.gz)
+
 * 10.5.6 (NA), [instantnoodlep_Q_200426_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_Q_200426_NA.tar.gz)
 
 * 10.5.6 (EU), [instantnoodlep_Q_200426_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_Q_200426_EU.tar.gz)
