@@ -1,3 +1,9 @@
+* 10.5.10 (NA), [instantnoodle_Q_200630_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_Q_200630_NA.tar.gz)
+
+* 10.5.8 (EU), [instantnoodle_Q_200630_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_Q_200630_EU.tar.gz)
+
+* 10.5.9 (IN), [instantnoodle_Q_200630_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_Q_200630_IN.tar.gz)
+
 * 10.5.9 (NA), [instantnoodle_Q_200530_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_Q_200530_NA.tar.gz)
 
 * 10.5.7 (EU), [instantnoodle_Q_200530_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_Q_200530_EU.tar.gz)
