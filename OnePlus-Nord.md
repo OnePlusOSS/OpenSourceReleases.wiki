@@ -1,3 +1,15 @@
+* 10.5.4 (EU), [avicii_Q_200805_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_200805_EU.tar.gz)
+
+* 10.5.4 (IN), [avicii_Q_200805_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_200805_IN.tar.gz)
+
+* 10.5.4 (NA), [avicii_Q_200805_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_200805_NA.tar.gz)
+
+* 10.5.3 (EU), [avicii_Q_200731_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_200731_EU.tar.gz)
+
+* 10.5.3 (IN), [avicii_Q_200731_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_200731_IN.tar.gz)
+
+* 10.5.3 (NA), [avicii_Q_200731_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_200731_NA.tar.gz)
+
 * 10.5.2 (NA), [avicii_Q_200717_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_200717_NA.tar.gz)
 
 * 10.5.2 (EU), [avicii_Q_200716_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_200716_EU.tar.gz)
