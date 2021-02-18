@@ -1,4 +1,4 @@
-* 10.0.15 (EU), [guacamole_Q_201105_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_201105_EU.tar.gz)
+* 10.0.10 (EU), [guacamole_Q_201105_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_201105_EU.tar.gz)
 
 * 10.3.7, [guacamole_Q_201105_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_Q_201105_NA.tar.gz)
 
