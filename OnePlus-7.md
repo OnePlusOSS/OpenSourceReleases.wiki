@@ -1,5 +1,7 @@
 * 10.0.10 (EU), [guacamoleb_Q_201105_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_201105_EU.tar.gz)
 
+* 10.0.9 (EU), [guacamoleb_Q_201011_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_201011_EU.tar.gz)
+
 * 10.3.7, [guacamoleb_Q_201105_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_201105_NA.tar.gz)
 
 * 10.3.6, [guacamoleb_Q_201011_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_Q_201011_NA.tar.gz)
