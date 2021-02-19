@@ -1,5 +1,7 @@
 * 10.0.15 (EU), [hotdogb_Q_201105_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogb_Q_201105_EU.tar.gz)
 
+* 10.0.14 (EU), [hotdogb_Q_201011_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogb_Q_201011_EU.tar.gz)
+
 * 10.0.15, [hotdogb_Q_201105_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogb_Q_201105_NA.tar.gz)
 
 * 10.0.14, [hotdogb_Q_201011_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogb_Q_201011_NA.tar.gz)
