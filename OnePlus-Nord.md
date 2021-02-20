@@ -1,3 +1,9 @@
+* OBT2 (NA), [avicii_R_210118_NA_OBT2.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210118_NA_OBT2.tar.gz)
+
+* OBT2 (EU), [avicii_R_210118_EU_OBT2.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210118_EU_OBT2.tar.gz)
+
+* OBT2 (IN), [avicii_R_210114_IN_OBT2.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210114_IN_OBT2.tar.gz)
+
 * OBT (NA), [avicii_R_201228_NA_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_201228_NA_OBT.tar.gz)
 
 * OBT (EU), [avicii_R_201228_EU_OBT.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_201228_EU_OBT.tar.gz)
