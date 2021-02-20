@@ -1,6 +1,7 @@
 # Phone
 
 # [OnePlus Nord](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-Nord)
+# [OnePlus 8T](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-8T)
 # [OnePlus 8 Pro](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-8-Pro)
 # [OnePlus 8](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-8)
 # [OnePlus 7T Pro](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-7T-Pro)
