@@ -1,3 +1,9 @@
+* 10.5.11 (IN), [avicii_Q_210204_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_210204_IN.tar.gz)
+
+* 10.5.11 (EU), [avicii_Q_210204_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_210204_EU.tar.gz)
+
+* 10.5.11 (NA), [avicii_Q_210204_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_210204_NA.tar.gz)
+
 * OBT3, [avicii_R_210129_NA_OBT3.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210129_NA_OBT3.tar.gz)
 
 * OBT3, [avicii_R_210130_EU_OBT3.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210130_EU_OBT3.tar.gz)
