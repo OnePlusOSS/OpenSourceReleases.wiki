@@ -1,3 +1,7 @@
+* OBT6 (NA), [instantnoodlep_R_210127_OBT6.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_210127_OBT6.tar.gz)
+
+* OBT5 (NA), [instantnoodlep_R_201212_OBT5.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_201212_OBT5.tar.gz)
+
 * OBT4 (NA), [instantnoodlep_R_201111_NA_OBT4.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_201111_NA_OBT4.tar.gz)
 
 * OBT3 (NA), [instantnoodlep_R_201020_NA_OBT3.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_201020_NA_OBT3.tar.gz)
