@@ -1,3 +1,7 @@
+* 14.I.17 (EU), [avicii_R_210210_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210210_EU.tar.gz)
+
+* 14.E.17 (IN), [avicii_R_210210_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210210_IN.tar.gz)
+
 * 10.5.11 (IN), [avicii_Q_210204_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_210204_IN.tar.gz)
 
 * 10.5.11 (EU), [avicii_Q_210204_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_Q_210204_EU.tar.gz)
