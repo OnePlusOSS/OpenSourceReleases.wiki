@@ -1,3 +1,5 @@
+* 14.O.17 (NA), [avicii_R_210224_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210224_NA.tar.gz)
+
 * 14.I.17 (EU), [avicii_R_210210_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210210_EU.tar.gz)
 
 * 14.E.17 (IN), [avicii_R_210210_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210210_IN.tar.gz)
