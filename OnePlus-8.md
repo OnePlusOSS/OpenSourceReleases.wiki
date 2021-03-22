@@ -1,3 +1,5 @@
+* OBT8, [instantnoodle_R_210310_NA_OBT8.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_R_210310_NA_OBT8.tar.gz)
+
 * OBT6 (NA), [instantnoodle_R_210127_OBT6.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_R_210127_OBT6.tar.gz)
 
 * OBT5 (NA), [instantnoodle_R_201212_OBT5.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_R_201212_OBT5.tar.gz)
