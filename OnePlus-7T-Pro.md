@@ -1,3 +1,5 @@
+* 11.HD01AA (IN/NA),[otdog_R_210316_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdog_R_210316_NA.tar.gz)
+
 * BOT4, [hotdog_R_210317_OBT4.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdog_R_210317_OBT4.tar.gz)
 
 * OBT3, [hotdog_R_210226_OBT3.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdog_R_210226_OBT3.tar.gz)
