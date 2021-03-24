@@ -1,3 +1,9 @@
+* 14.I.19 (EU), [avicii_R_210313_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210313_EU.tar.gz)
+
+* 14.E.19 (IN), [avicii_R_210313_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210313_IN.tar.gz)
+
+* 14.O.19 (NA), [avicii_R_210313_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210313_NA.tar.gz)
+
 * 14.I.18 (IN), [avicii_R_210310_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210310_IN.tar.gz)
 
 * 14.E.18 (EU), [avicii_R_210311_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210311_EU.tar.gz)
