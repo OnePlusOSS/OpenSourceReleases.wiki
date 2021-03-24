@@ -1,3 +1,5 @@
+* 11.HD65BA (EU),[hotdogb_R_210316_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogb_R_210316_EU.tar.gz)
+
 * 11.HD65AA (IN/NA), [hotdogb_R_210316_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogb_R_210316_NA.tar.gz)
 
 * BOT4, [hotdogb_R_210319_OBT4.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogb_R_210319_OBT4.tar.gz)
