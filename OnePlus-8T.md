@@ -1,3 +1,9 @@
+* 11.0.8.12.KB05DA (IN), [kebab_R_210322_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/kebab_R_210322_IN.tar.gz)
+
+* 11.0.8.12.KB05BA (EU), [kebab_R_210322_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/kebab_R_210322_EU.tar.gz)
+
+* 11.0.8.11.KB05AA (NA), [kebab_R_210322_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/kebab_R_210322_NA.tar.gz)
+
 * OBT2, [kebab_R_210310_NA_OBT2.tar.gz](https://oneplusoss.s3.amazonaws.com/kebab_R_210310_NA_OBT2.tar.gz)
 
 * OBT1 (NA), [kebab_R_210226_NA_OBT1.tar.gz](https://oneplusoss.s3.amazonaws.com/kebab_R_210226_NA_OBT1.tar.gz)
