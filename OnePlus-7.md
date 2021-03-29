@@ -1,3 +1,7 @@
+* 11.GM57BA (EU),[guacamoleb_R_210322_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_R_210322_EU.tar.gz)
+
+* 11.GM57AA (IN), [guacamoleb_R_210322_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_R_210322_IN.tar.gz)
+
 * OBT4, [guacamoleb_R_210319_OBT4.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamoleb_R_210319_OBT4.tar.gz)
 
 * OBT2, [guacamoleb_R_210129_OBT2.tar.gz)](https://oneplusoss.s3.amazonaws.com/guacamoleb_R_210129_OBT2.tar.gz)
