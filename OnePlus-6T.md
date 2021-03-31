@@ -1,3 +1,5 @@
+* 10.3.9 (TMO), [fajitat_Q_210308_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/fajitat_Q_210308_NA.tar.gz)
+
 * 10.3.8, [fajita_Q_210121.tar.gz](https://oneplusoss.s3.amazonaws.com/fajita_Q_210121.tar.gz)
 
 * 10.3.3(TMO), [fajitat_Q_200330.tar.gz](https://oneplusoss.s3.amazonaws.com/fajitat_Q_200330.tar.gz)
