@@ -1,5 +1,6 @@
 # Phone
 
+# [OnePlus 9 Pro](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-9-Pro)
 # [OnePlus 9](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-9)
 # [OnePlus Nord N100](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-Nord-N100)
 # [OnePlus Nord N10](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-Nord-N10)
