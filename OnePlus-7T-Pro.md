@@ -1,3 +1,5 @@
+* 11.0.0.2.HD01AA (NA), [hotdog_R_210414_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdog_R_210414_NA.tar.gz)
+
 * 10.0.43.HD61CB (NA), [hotdogg_Q_210311_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogg_Q_210311_NA.tar.gz)
 
 * 11.HD01BA (EU),[hotdog_R_210316_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdog_R_210316_EU.tar.gz)
