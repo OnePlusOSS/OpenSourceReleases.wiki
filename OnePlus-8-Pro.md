@@ -1,3 +1,9 @@
+* 11.0.6.6.IN11BA (EU), [instantnoodlep_R_210518_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_210518_EU.tar.gz)
+
+* 11.0.6.6.IN11DA (IN), [instantnoodlep_R_210518_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_210518_IN.tar.gz)
+
+* 11.0.6.6.IN11AA (NA), [instantnoodlep_R_210518_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_210518_NA.tar.gz)
+
 * OBT9 (NA), [instantnoodlep_R_210406_OBT3.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_210406_OBT3.tar.gz)
 
 * 11.0.5.5.IN11DA (IN), [instantnoodlep_R_210322_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_210322_IN.tar.gz)
