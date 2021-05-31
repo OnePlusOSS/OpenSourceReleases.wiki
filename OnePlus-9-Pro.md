@@ -1,3 +1,5 @@
+* 11.2.6.6.LE15DA (IN), [lemonadep_R_210525_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/lemonadep_R_210525_IN.tar.gz)
+
 * 11.2.5.5.LE15AA (NA), [lemonadep_R_210501_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/lemonadep_R_210501_NA.tar.gz)
 
 * 11.2.5.5.LE15BA (EU), [lemonadep_R_210501_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/lemonadep_R_210501_EU.tar.gz)
