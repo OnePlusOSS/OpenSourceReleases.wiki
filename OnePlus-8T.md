@@ -1,3 +1,5 @@
+* OBT5 (NA), [kebab_R_210507_OBT5_NA.tar.5](https://oneplusoss.s3.amazonaws.com/kebab_R_210507_OBT5_NA.tar.gz)
+
 * 11.0.8.13.KB05BA (EU), [kebab_R_210518_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/kebab_R_210518_EU.tar.gz)
 
 * 11.0.8.13.KB05DA (IN), [kebab_R_210518_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/kebab_R_210518_IN.tar.gz)
