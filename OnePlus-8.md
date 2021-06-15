@@ -1,3 +1,5 @@
+* 11.2.7.7.LE25DA (IN), [instantnoodle_R_210529_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_R_210529_IN.tar.gz)
+
 * OBT10 (NA), [instantnoodle_R_210507_OBT10_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_R_210507_OBT10_NA.tar.gz)
 
 * 11.0.6.6.IN21BA (EU), [instantnoodle_R_210518_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_R_210518_EU.tar.gz)
