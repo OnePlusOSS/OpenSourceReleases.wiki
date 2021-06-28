@@ -4,6 +4,7 @@
 # [OnePlus 9 Pro](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-9-Pro)
 # [OnePlus 9](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-9)
 # [OnePlus Nord CE](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-Nord-CE)
+# [OnePlus Nord N200](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-Nord-N200)
 # [OnePlus Nord N100](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-Nord-N100)
 # [OnePlus Nord N10](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-Nord-N10)
 # [OnePlus Nord](https://github.com/OnePlusOSS/OpenSourceReleases/wiki/OnePlus-Nord)
