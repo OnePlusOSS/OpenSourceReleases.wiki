@@ -1,6 +1,8 @@
-11.0.2.1.HD65BA [NA], [hotdogb_R_210717_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogb_R_210717_NA.tar.gz)
+* 11.0.2.1.HD65BA (EU), [hotdogb_R_210718_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogb_R_210718_EU.tar.gz)
 
-* 11.0.1.3.HD63CB [TMO], [hotdogt_R_210602_TMO.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogt_R_210602_TMO.tar.gz)
+* 11.0.2.1.HD65BA (NA), [hotdogb_R_210717_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogb_R_210717_NA.tar.gz)
+
+* 11.0.1.3.HD63CB (TMO), [hotdogt_R_210602_TMO.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogt_R_210602_TMO.tar.gz)
 
 * 11.0.1.1.HD65BA (EU), [hotdogb_R_210520_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogb_R_210520_EU.tar.gz)
 
