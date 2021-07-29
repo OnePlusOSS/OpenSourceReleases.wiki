@@ -1,6 +1,8 @@
-* 11.0.2.1.GM21AA [NA], [guacamole_R_210717_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_R_210717_NA.tar.gz)
+* 11.0.2.1. GM21BA (EU), [guacamole_R_210717_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_R_210717_EU.tar.gz)
 
-* 11.0.1.3.GM31CB [TMO], [guacamolet_R_210602_TMO.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamolet_R_210602_TMO.tar.gz)
+* 11.0.2.1.GM21AA (NA), [guacamole_R_210717_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_R_210717_NA.tar.gz)
+
+* 11.0.1.3.GM31CB (TMO), [guacamolet_R_210602_TMO.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamolet_R_210602_TMO.tar.gz)
 
 * 11.0.1.1. GM21BA (EU), [guacamole_R_210520_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/guacamole_R_210520_EU.tar.gz)
 
