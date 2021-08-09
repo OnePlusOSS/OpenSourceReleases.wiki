@@ -1,1 +1,0 @@
-* DN2101_11.A.07 (NA), [denniz_R_210723_NA.tar.gz](http://oneplusoss.s3.amazonaws.com/denniz_R_210723_NA.tar.gz)
