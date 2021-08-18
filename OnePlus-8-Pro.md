@@ -1,5 +1,3 @@
-* 11.0.8.8.IN11BA (EU), [instantnoodlep_R_210731_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_210731_EU.tar.gz)
-
 * OBT11 (NA), [instantnoodlep_R_210603_NA_OBT11.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_210603_NA_OBT11.tar.gz)
 
 * 11.0.7.7.IN11DA [IN], [instantnoodlep_R_210601_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlep_R_210601_IN.tar.gz)
