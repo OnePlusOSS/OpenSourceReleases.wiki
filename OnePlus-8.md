@@ -1,3 +1,5 @@
+* 11.0.8.8.IN21AA (NA), [instantnoodle_R_210731_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_R_210731_NA.tar.gz)
+
 * 11.0.8.8.IN21BA (EU), [instantnoodle_R_210731_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodle_R_210731_EU.tar.gz)
 
 * 11.0.3.5.IN55CB (TMO),[instantnoodlet_R_210626_TMO.tar.gz](https://oneplusoss.s3.amazonaws.com/instantnoodlet_R_210626_TMO.tar.gz)
