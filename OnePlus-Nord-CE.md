@@ -1,3 +1,9 @@
+* 11.0.6.6.EB13BA (EU), [ebba_R_210813_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/ebba_R_210813_EU.tar.gz)
+
+* 11.0.6.6.EB13DA (IN), [ebba_R_210813_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/ebba_R_210813_IN.tar.gz)
+
+* 11.0.6.6.EB13AA (NA), [ebba_R_210813_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/ebba_R_210813_NA.tar.gz)
+
 * 11.0.5.5.EB13BA (EU), [ebba_R_210722_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/ebba_R_210722_EU.tar.gz)
 
 * 11.0.5.5.EB13DA (IN), [ebba_R_210722_IN.tar.gz ](https://oneplusoss.s3.amazonaws.com/ebba_R_210722_IN.tar.gz)
