@@ -1,3 +1,5 @@
+* 11.2.7.7.LE54CB (TMO), [lemonadet_R_210916_TMO.tar.gz](https://oneplusoss.s3.amazonaws.com/lemonadet_R_210916_TMO.tar.gz)
+
 * 11.2.9.9.LE25DA [IN], [lemonade_R_210910_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/lemonade_R_210910_IN.tar.gz)
 
 * 11.2.9.9.LE25BA [EU], [lemonade_R_210910_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/lemonade_R_210910_EU.tar.gz)
