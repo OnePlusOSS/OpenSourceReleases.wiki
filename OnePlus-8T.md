@@ -1,3 +1,5 @@
+* 11.0.11.11.KB05BA (EU), [kebab_R_211009_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/kebab_R_211009_EU.tar.gz)
+
 * 11.0.9.9.KB05DA (IN), [kebab_R_210731_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/kebab_R_210731_IN.tar.gz)
 
 * 11.0.12.14KB09CB (TMO), [kebabt_R_210809_TMO.tar.gz](https://oneplusoss.s3.amazonaws.com/kebabt_R_210809_TMO.tar.gz)
