@@ -1,3 +1,9 @@
+* 11.1.6.6.AC01DA (IN), [avicii_R_210925_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210925_IN.tar.gz)
+
+* 11.1.6.6.AC01BA (EU), [avicii_R_210925_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210925_EU.tar.gz)
+
+* 11.1.6.6.AC01AA (NA), [avicii_R_210925_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210925_NA.tar.gz)
+
 * 11.1.5.5.AC01DA (IN), [avicii_R_210813_IN.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210813_IN.tar.gz)
 
 * 11.1.5.5.AC01BA (EU), [avicii_R_210813_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/avicii_R_210813_EU.tar.gz)
