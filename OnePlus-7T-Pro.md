@@ -1,3 +1,5 @@
+* 11.0.1.6.HD61CB (NA), [hotdogg_R_211207_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogg_R_211207_NA.tar.gz)
+
 * 11.0.1.5.HD61CB (NA), [hotdogg_R_211012_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogg_R_211012_NA.tar.gz)
 
 * 11.0.1.4.HD61CB (NA), [hotdogg_R_210802_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/hotdogg_R_210802_NA.tar.gz)
