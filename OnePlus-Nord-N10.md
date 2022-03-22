@@ -1,3 +1,5 @@
+* 11.0.4.BE86AA (NA), [billie8_R_211229_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/billie8_R_211229_NA.tar.gz)
+
 * 11.0.4.BE89BA (EU/TR), [billie8_R_211229_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/billie8_R_211229_EU.tar.gz)
 
 * 11.0.3.BE88CF(MPCS), [billie8t_R_220111_MPCS.tar.gz](https://oneplusoss.s3.amazonaws.com/billie8t_R_220111_MPCS.tar.gz)
