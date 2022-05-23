@@ -1,3 +1,5 @@
+* 10.5.20.BE86AA (Telcel), [billie8_Q_220111_Telcel.tar.gz](https://oneplusoss.s3.amazonaws.com/billie8_Q_220111_Telcel.tar.gz)
+
 * 11.0.4.BE88CB (TMO), [billie8t_R_220301_TMO.tar.gz](https://oneplusoss.s3.amazonaws.com/billie8t_R_220301_TMO.tar.gz)
 
 * 11.0.4.BE88CF (MPCS), [billie8t_R_220301_MPCS.tar.gz](https://oneplusoss.s3.amazonaws.com/billie8t_R_220301_MPCS.tar.gz)
