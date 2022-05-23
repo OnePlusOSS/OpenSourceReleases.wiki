@@ -1,3 +1,5 @@
+* 11.0.5.BE89BA (EU), [billie8_R_220301_EU.tar.gz](https://oneplusoss.s3.amazonaws.com/billie8_R_220301_EU.tar.gz)
+
 * 11.0.5.BE86AA (NA), [billie8_R_220301_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/billie8_R_220301_NA.tar.gz)
 
 * 10.5.20.BE86AA (Telcel), [billie8_Q_220111_Telcel.tar.gz](https://oneplusoss.s3.amazonaws.com/billie8_Q_220111_Telcel.tar.gz)
