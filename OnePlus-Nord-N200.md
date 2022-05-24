@@ -1,3 +1,5 @@
+* 11.0.1.11.DE18CB (NA), [dre8t_R_220302_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/dre8t_R_220302_NA.tar.gz)
+
 * 11.0.1.9.DE18CB(NA), [dre8t_R_220107_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/dre8t_R_220107_NA.tar.gz)
 
 * 11.0.5.0.DE17AA (NA), [dre9_R_220110_NA.tar.gz](https://oneplusoss.s3.amazonaws.com/dre9_R_220110_NA.tar.gz)
