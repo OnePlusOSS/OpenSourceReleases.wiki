@@ -1,3 +1,7 @@
+* 11.0.5.BE82CF (MPCS), [bengal_R_220331_METRO.tar.gz](https://oneplusoss.s3.amazonaws.com/bengal_R_220331_METRO.tar.gz)
+
+* 11.0.5.BE82CB(TMO), [bengal_R_220331_TMO.tar.gz](https://oneplusoss.s3.amazonaws.com/bengal_R_220331_TMO.tar.gz)
+
 * 11.0.4.BE82CF (MPCS), [bengal_R_220129_MPCS.tar.gz](https://oneplusoss.s3.amazonaws.com/bengal_R_220129_MPCS.tar.gz)
 
 * 11.0.4.BE82CB (TMO), [bengal_R_220129_TMO.tar.gz](https://oneplusoss.s3.amazonaws.com/bengal_R_220129_TMO.tar.gz)
